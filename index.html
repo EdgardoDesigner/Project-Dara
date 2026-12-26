@@ -264,8 +264,7 @@
                                 <select id="ed-cert-category"
                                     class="w-full rounded-xl border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-accent focus:outline-none">
                                     <option value="Olimpiade Ekonomi">Olimpiade Ekonomi</option>
-                                    <option value="Esai & Analisis">Esai &amp; Analisis</option>
-                                    <option value="Seminar & Pelatihan">Seminar &amp; Pelatihan</option>
+                                    <option value="Penghargaan">Penghargaan</option>
                                 </select>
                             </div>
                             <div>
@@ -420,14 +419,14 @@
                         class="order-1 lg:order-2 lg:col-span-5 card-surface rounded-2xl bg-surface p-3 border border-line shadow-card">
                         <div
                             class="overflow-hidden rounded-xl min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] aspect-[4/5] bg-warm">
-                            <img src="assets/IMG_4021.JPG.jpeg"
-                                alt="Diskusi kelompok pelajar penuh semangat saat mempersiapkan lomba dan proyek"
+                            <img src="assets/kegiatan-lapangan.webp"
+                                alt="Dara bersama tim dalam kegiatan lapangan sekolah"
                                 class="h-full w-full object-cover object-top" />
                         </div>
                         <figcaption
                             class="px-2 pt-3 pb-1 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs sm:text-sm">
-                            <span class="font-semibold text-ink">Ruang Diskusi &amp; Lomba Ekonomi</span>
-                            <span class="text-muted">Ceria, ekspresif, terus bertumbuh</span>
+                            <span class="font-semibold text-ink">Kegiatan &amp; Kerja Tim</span>
+                            <span class="text-muted">Aktif, kolaboratif, terus bertumbuh</span>
                         </figcaption>
                     </figure>
 
@@ -596,13 +595,9 @@
                         class="cert-filter-btn min-h-[40px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-muted hover:text-ink hover:bg-warm transition-colors">
                         Olimpiade Ekonomi
                     </button>
-                    <button type="button" data-filter="Esai & Analisis"
+                    <button type="button" data-filter="Penghargaan"
                         class="cert-filter-btn min-h-[40px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-muted hover:text-ink hover:bg-warm transition-colors">
-                        Esai &amp; Analisis
-                    </button>
-                    <button type="button" data-filter="Seminar & Pelatihan"
-                        class="cert-filter-btn min-h-[40px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-muted hover:text-ink hover:bg-warm transition-colors">
-                        Seminar &amp; Pelatihan
+                        Penghargaan
                     </button>
                 </div>
 
@@ -830,7 +825,7 @@
     </div>
 
     <script>
-        const STORAGE_KEY = 'dara_portfolio_v11';
+        const STORAGE_KEY = 'dara_portfolio_foto-kompres_v12';
         const AUTH_KEY = 'dara_portfolio_auth_v1';
         const ADMIN_USERNAME = 'dara';
         const ADMIN_PLAIN_PW = 'dara123';
@@ -872,79 +867,71 @@
             certificates: [
                 {
                     id: 'cert-1',
-                    title: 'Olimpiade Ekonomi & Kebijakan Publik Pelajar',
+                    title: 'Peserta Olimpiade Sains Nasional Bidang Ekonomi',
                     category: 'Olimpiade Ekonomi',
                     year: '2026',
-                    issuer: 'Himpunan Mahasiswa Ekonomi',
-                    achievement: 'Semifinalis Tingkat Regional',
-                    image: 'assets/piagam-penghargaan.jpg',
-                    notes: 'Menguji analisis permintaan-penawaran, inflasi daerah, dan studi kasus UMKM. Sempat deg-degan di sesi presentasi, tapi justru di situlah kepercayaan diriku ikut terasah.'
+                    issuer: 'PUSPRESNAS',
+                    achievement: 'Peserta',
+                    image: 'assets/sertifikat-osn-ekonomi.jpeg',
+                    notes: 'Mengikuti Olimpiade Sains Nasional bidang Ekonomi sebagai pengalaman untuk mengasah pengetahuan dan keberanian berkompetisi.'
                 },
                 {
                     id: 'cert-2',
-                    title: 'Kompetisi Esai Ekonomi Kreatif & Literasi Keuangan',
-                    category: 'Esai & Analisis',
-                    year: '2025',
-                    issuer: 'Forum Pelajar IPS Nusantara',
-                    achievement: 'Juara 2 Kategori Pelajar',
-                    image: 'assets/IMG_2372.JPG.jpeg',
-                    notes: 'Membahas kebiasaan menabung dan perencanaan anggaran anak muda secara praktis dengan bahasa yang mudah dipahami.'
-                },
-                {
-                    id: 'cert-3',
-                    title: 'Workshop Analisis Data Ekonomi & Debat Kebijakan',
-                    category: 'Seminar & Pelatihan',
-                    year: '2025',
-                    issuer: 'Komunitas Studi Ekonomi Sekolah',
-                    achievement: 'Peserta Terbaik Sesi Diskusi',
-                    image: 'assets/IMG_5683.PNG',
-                    notes: 'Belajar membaca tren harga dan menyampaikan argumen singkat dengan runtut tanpa kehilangan energi antusias.'
+                    title: 'Sertifikat Apresiasi Kompetisi KSR',
+                    category: 'Penghargaan',
+                    year: '2026',
+                    issuer: 'Kegiatan KSR Sekolah',
+                    achievement: 'Peserta',
+                    image: 'assets/sertifikat-apresiasi.webp',
+                    notes: 'Dokumentasi apresiasi atas partisipasi dalam kegiatan dan kompetisi KSR.'
                 }
             ],
             organizations: [
                 {
                     id: 'org-1',
-                    orgName: 'Bazar Wirausaha & Pasar Kreatif IPS',
-                    role: 'Koordinator Tim Lapangan & Relasi Tenant',
+                    orgName: 'OSIS — Appreciation of Art',
+                    role: 'Panitia Acara',
                     period: '2026',
-                    image: 'assets/IMG_5679.jpg',
-                    description: 'Mengatur alur lapak, menyusun skema harga promo, dan berkoordinasi langsung dengan peserta bazar. Seru karena ketemu banyak orang dan melihat ide jualan berjalan nyata.'
+                    image: 'assets/panitia-osis-aoa.webp',
+                    description: 'Berperan dalam kepanitiaan acara Appreciation of Art (AOA), bekerja sama menyiapkan acara dan menjaga suasana tetap meriah.'
                 },
                 {
                     id: 'org-2',
-                    orgName: 'OSIS / Divisi Sosial, Komunikasi & Dokumentasi',
-                    role: 'Penggerak Kegiatan & Dokumentator',
-                    period: '2025 – 2026',
-                    image: 'assets/IMG_5651.jpg',
-                    description: 'Menjembatani komunikasi antaranggota, membantu briefing acara, sekaligus memotret momen-momen kecil yang sering kelewat saat semua orang sibuk bekerja.'
+                    orgName: 'OSIS — Sidang LPJ',
+                    role: 'Peserta & Pengurus',
+                    period: '2026',
+                    image: 'assets/sidang-lpj-osis.webp',
+                    description: 'Mengikuti sidang laporan pertanggungjawaban OSIS sebagai bagian dari proses evaluasi dan pembelajaran organisasi.'
                 },
                 {
                     id: 'org-3',
-                    orgName: 'Klub Diskusi & Simulasi Ekonomi Pelajar',
-                    role: 'Moderator & Penyusun Studi Kasus',
-                    period: '2025',
-                    image: 'assets/IMG_5680.jpg',
-                    description: 'Memandu sesi tanya-jawab mingguan seputar isu ekonomi sehari-hari supaya teman-teman lebih santai dan percaya diri berpendapat.'
+                    orgName: 'Tim Hoki Sekolah',
+                    role: 'Anggota Tim',
+                    period: '2026',
+                    image: 'assets/juara-hoki.webp',
+                    description: 'Menjadi bagian dari tim hoki dan belajar tentang kekompakan, disiplin latihan, serta semangat bertanding.'
+                },
+                {
+                    id: 'org-4',
+                    orgName: 'Ekskul Desain Grafis',
+                    role: 'Peserta',
+                    period: '2026',
+                    image: 'assets/ekskul-desain-grafis.webp',
+                    description: 'Mengeksplorasi desain grafis melalui kegiatan ekstrakurikuler dan belajar mengembangkan ide visual.'
                 }
             ],
             moments: [
                 {
                     id: 'mom-1',
-                    title: 'Catatan Sebelum Babak Final',
-                    caption: 'Merangkum poin ekonomi mikro dan studi kasus di sela tawa biar pikiran tetap segar dan nggak tegang berlebihan.',
-                    image: 'assets/IMG_4021.JPG.jpeg'
+                    title: 'Penghargaan Drama Terbaik',
+                    caption: 'Momen menerima penghargaan drama terbaik dalam rangka Bulan Bahasa 2026.',
+                    image: 'assets/penghargaan-drama.webp'
                 },
                 {
                     id: 'mom-2',
-                    title: 'Tawa Setelah Rapat Selesai',
-                    caption: 'Momen melepas penat dan saling menyemangati lagi setelah menyusun rundown acara.',
-                    image: 'assets/IMG_5474.JPEG'
-                },
-                {
-                    id: 'mom-3',
-                    title: 'Jurnal Hal Baru Minggu Ini',
-                    caption: 'Mencatat pelajaran dari percobaan pertama yang kadang gugup di awal, tapi selalu bikin bertumbuh.',
-                    image: 'assets/IMG_5683.PNG'
+                    title: 'Momen Bersama Tim di Lapangan',
+                    caption: 'Kebersamaan setelah kegiatan lapangan—tentang kerja sama, energi positif, dan pengalaman yang berkesan.',
+                    image: 'assets/kegiatan-lapangan.webp'
                 }
             ]
         };
@@ -1419,7 +1406,7 @@
             if (!isLoggedIn) return openLoginModal();
             const imageUrl = await readImageFile(
                 document.getElementById('ed-cert-file'),
-                'assets/piagam-penghargaan.jpg'
+                'assets/sertifikat-osn-ekonomi.jpeg'
             );
 
             state.certificates.unshift({
@@ -1446,7 +1433,7 @@
             if (!isLoggedIn) return openLoginModal();
             const imageUrl = await readImageFile(
                 document.getElementById('ed-org-file'),
-                'assets/IMG_5651.jpg'
+                'assets/panitia-osis-aoa.webp'
             );
 
             state.organizations.unshift({
@@ -1471,7 +1458,7 @@
             if (!isLoggedIn) return openLoginModal();
             const imageUrl = await readImageFile(
                 document.getElementById('ed-moment-file'),
-                'assets/IMG_5474.JPEG'
+                'assets/kegiatan-lapangan.webp'
             );
 
             state.moments.unshift({
