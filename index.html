@@ -1026,6 +1026,8 @@
                   src="${escapeHtml(item.image || '')}"
                   alt="${escapeHtml(item.title)}"
                   class="h-full w-full object-cover object-[center_bottom]"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div class="min-w-0">
@@ -1176,7 +1178,9 @@
               <img
                 src="${escapeHtml(item.image)}"
                 alt="${escapeHtml(item.orgName)}"
-                class="h-full w-full object-cover object-[center_bottom]"
+                class="h-full w-full object-cover ${item.image.includes('panitia-osis') ? 'object-[center_55%]' : 'object-[center_center]'}"
+                loading="lazy"
+                decoding="async"
               />
             </div>
             <div class="px-2 pt-4 pb-2 space-y-2">
@@ -1210,6 +1214,8 @@
                 src="${escapeHtml(first.image)}"
                 alt="${escapeHtml(first.title)}"
                 class="h-full w-full object-cover object-[center_bottom]"
+                loading="lazy"
+                decoding="async"
               />
             </div>
             <figcaption class="px-2 pt-4 pb-1 space-y-1">
@@ -1228,6 +1234,8 @@
                     src="${escapeHtml(m.image)}"
                     alt="${escapeHtml(m.title)}"
                     class="h-full w-full object-cover object-[center_bottom]"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <figcaption class="px-2 lg:px-0 py-1 space-y-1">
