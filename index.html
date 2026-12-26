@@ -421,7 +421,7 @@
                             class="overflow-hidden rounded-xl min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] aspect-[4/5] bg-warm">
                             <img src="assets/kegiatan-lapangan.webp"
                                 alt="Dara bersama tim dalam kegiatan lapangan sekolah"
-                                class="h-full w-full object-cover object-top" />
+                                class="h-full w-full object-cover object-[center_bottom]" />
                         </div>
                         <figcaption
                             class="px-2 pt-3 pb-1 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs sm:text-sm">
@@ -811,7 +811,7 @@
             </div>
 
             <div class="overflow-hidden rounded-xl aspect-[16/10] bg-warm border border-line">
-                <img id="detail-image" src="" alt="" class="h-full w-full object-cover" />
+                <img id="detail-image" src="" alt="" class="h-full w-full object-cover object-[center_bottom]" />
             </div>
 
             <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
@@ -1025,7 +1025,7 @@
                 <img
                   src="${escapeHtml(item.image || '')}"
                   alt="${escapeHtml(item.title)}"
-                  class="h-full w-full object-cover"
+                  class="h-full w-full object-cover object-[center_bottom]"
                 />
               </div>
               <div class="min-w-0">
@@ -1132,7 +1132,7 @@
                 <img
                   src="${escapeHtml(item.image)}"
                   alt="${escapeHtml(item.title)}"
-                  class="h-full w-full object-cover"
+                  class="h-full w-full object-cover object-[center_bottom]"
                 />
               </div>
               <div class="px-2 pt-4 space-y-2">
@@ -1176,7 +1176,7 @@
               <img
                 src="${escapeHtml(item.image)}"
                 alt="${escapeHtml(item.orgName)}"
-                class="h-full w-full object-cover"
+                class="h-full w-full object-cover object-[center_bottom]"
               />
             </div>
             <div class="px-2 pt-4 pb-2 space-y-2">
@@ -1203,13 +1203,13 @@
             }
             const [first, ...rest] = state.moments;
             momentsContainer.innerHTML = `
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
           <figure class="lg:col-span-7 card-surface rounded-2xl bg-surface p-3 border border-line shadow-card flex flex-col justify-between">
             <div class="overflow-hidden rounded-xl aspect-[16/10] bg-warm">
               <img
                 src="${escapeHtml(first.image)}"
                 alt="${escapeHtml(first.title)}"
-                class="h-full w-full object-cover"
+                class="h-full w-full object-cover object-[center_bottom]"
               />
             </div>
             <figcaption class="px-2 pt-4 pb-1 space-y-1">
@@ -1222,12 +1222,12 @@
             ${rest
                     .map(
                         (m) => `
-              <figure class="card-surface rounded-2xl bg-surface p-3 border border-line shadow-card flex flex-col sm:flex-row lg:flex-row items-center gap-4">
+              <figure class="card-surface rounded-2xl bg-surface p-3 border border-line shadow-card flex flex-col sm:flex-row lg:flex-row items-start gap-4">
                 <div class="overflow-hidden rounded-xl w-full sm:w-36 lg:w-40 aspect-[4/3] bg-warm shrink-0">
                   <img
                     src="${escapeHtml(m.image)}"
                     alt="${escapeHtml(m.title)}"
-                    class="h-full w-full object-cover"
+                    class="h-full w-full object-cover object-[center_bottom]"
                   />
                 </div>
                 <figcaption class="px-2 lg:px-0 py-1 space-y-1">
