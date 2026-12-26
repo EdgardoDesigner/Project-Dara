@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prasasti Dara Kusuma — Portofolio IPS, Ekonomi, Sertifikat & Organisasi</title>
+    <meta name="description"
+        content="Portofolio pelajar IPS: catatan ekonomi, arsip sertifikat lomba, dokumentasi organisasi, dan momen bertumbuh." />
+
+    <!-- OPEN GRAPH & TWITTER CARD -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Dara" />
+    <meta property="og:title" content="Prasasti Dara Kusuma — Portofolio IPS, Ekonomi, Sertifikat & Organisasi" />
+    <meta property="og:description"
+        content="Cerita anak IPS yang aktif di lomba ekonomi, organisasi, dan mengabadikan momen bertumbuh." />
+    <meta property="og:image"
+        content="assets/IMG_5651.jpg" />
+    <meta property="og:image:alt" content="Diskusi kelompok pelajar IPS mempersiapkan lomba ekonomi" />
+    <meta property="og:url" content="https://dara-portfolio.example.com/" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Prasasti Dara Kusuma — Portofolio IPS, Ekonomi & Organisasi" />
+    <meta name="twitter:description"
+        content="Catatan ekonomi, sertifikat lomba, organisasi, dan momen kecil yang kuabadikan." />
+    <meta name="twitter:image"
+        content="assets/IMG_5651.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Bricolage Grotesque"', 'sans-serif'],
+                    },
+                    colors: {
+                        canvas: '#FBF7F1',
+                        surface: '#FFFDF9',
+                        ink: '#1E1916',
+                        muted: '#5E534A',
+                        line: '#E7DDD0',
+                        accent: '#C85A32',
+                        accentHover: '#A84724',
+                        warm: '#F2E7D8',
+                    },
+                    boxShadow: {
+                        card: '0 10px 28px -14px rgba(30, 25, 22, 0.08)',
+                        lift: '0 20px 38px -16px rgba(30, 25, 22, 0.14)',
+                        cta: '0 10px 24px -8px rgba(200, 90, 50, 0.36)',
+                        nav: '0 14px 34px -10px rgba(30, 25, 22, 0.18)',
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        * {
+            font-family: 'Bricolage Grotesque', sans-serif;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 100%;
+            height: 2px;
+            background-color: #C85A32;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        .bottom-nav-item {
+            transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                color 0.2s ease,
+                background-color 0.2s ease;
+        }
+
+        .bottom-nav-item:active {
+            transform: scale(0.95);
+        }
+
+        .bottom-nav-item.is-active {
+            background-color: #C85A32;
+            color: #FFFDF9;
+        }
+
+        .btn-primary {
+            transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 26px -8px rgba(200, 90, 50, 0.42);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .card-surface {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.25s ease;
+        }
+
+        .card-surface:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 38px -16px rgba(30, 25, 22, 0.14);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+
+            .card-surface,
+            .btn-primary,
+            .bottom-nav-item,
+            .nav-link::after {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-canvas text-ink antialiased selection:bg-accent/15 selection:text-accent pb-24 md:pb-0">
+    <!-- HEADER 3 KOLOM: LOGO KIRI (TRIGGER LOGIN) · NAVIGASI TENGAH · CTA KANAN -->
+    <header class="sticky top-0 z-40 w-full bg-canvas/90 backdrop-blur-md border-b border-line/80">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between gap-4">
+                <div class="flex items-center gap-2.5 shrink-0">
+                    <button id="brand-login-trigger" type="button" title="Klik untuk login ke halaman tambah konten"
+                        class="group flex items-center gap-2.5 text-lg sm:text-xl font-bold tracking-[-0.03em] text-ink cursor-pointer focus:outline-none">
+                        <span
+                            class="h-2.5 w-2.5 rounded-full bg-accent group-hover:scale-125 transition-transform"></span>
+                        <span class="group-hover:text-accent transition-colors">Dara</span>
+                    </button>
+                    <span id="admin-badge"
+                        class="hidden items-center gap-1.5 rounded-full bg-warm border border-line px-2.5 py-0.5 text-[11px] font-semibold text-ink">
+                        <span class="h-1.5 w-1.5 rounded-full bg-emerald-600"></span>
+                        <span>dara</span>
+                    </span>
+                </div>
+
+                <nav id="desktop-user-nav" aria-label="Navigasi utama"
+                    class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+                    <a href="#tentang" class="nav-link hover:text-ink transition-colors">Tentang</a>
+                    <a href="#sertifikat" class="nav-link hover:text-ink transition-colors">Sertifikat</a>
+                    <a href="#organisasi" class="nav-link hover:text-ink transition-colors">Organisasi</a>
+                    <a href="#momen" class="nav-link hover:text-ink transition-colors">Momen</a>
+                </nav>
+
+                <div class="flex items-center gap-2.5 shrink-0">
+                    <button id="toggle-kelola-view-btn" type="button"
+                        class="hidden min-h-[40px] items-center justify-center rounded-xl bg-ink px-3.5 py-2 text-xs font-semibold text-white hover:bg-ink/90 transition-colors">
+                        Halaman Pengguna
+                    </button>
+                    <button id="logout-admin-btn" type="button"
+                        class="hidden min-h-[40px] items-center justify-center rounded-xl border border-line bg-surface px-3.5 py-2 text-xs font-semibold text-muted hover:text-ink hover:bg-warm transition-colors">
+                        Keluar
+                    </button>
+                    <a id="header-sapa-btn" href="#kontak"
+                        class="btn-primary inline-flex min-h-[44px] items-center justify-center rounded-xl bg-accent px-5 py-2.5 text-sm font-semibold text-white hover:bg-accentHover shadow-cta">
+                        Sapa Aku
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HALAMAN KHUSUS KELOLA KONTEN (TAMPIL SENDIRI TANPA HALAMAN PENGGUNA SAAT DIAKSES) -->
+    <section id="kelola-konten" class="hidden min-h-[calc(100vh-5rem)] bg-canvas py-10 sm:py-12"
+        aria-label="Halaman Kelola & Tambah Konten">
+        <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 space-y-7">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-line pb-5">
+                <div class="space-y-1">
+                    <p class="text-xs font-bold uppercase tracking-wider text-accent">
+                        Halaman Kelola Konten · Login sebagai dara
+                    </p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-[-0.025em] text-ink">
+                        Tambah &amp; Kelola Konten Portofolio
+                    </h2>
+                    <p class="text-sm text-muted">
+                        Konten yang ditambahkan atau dihapus di sini langsung terhubung ke tampilan pengguna.
+                    </p>
+                </div>
+
+                <button id="back-to-user-page-btn" type="button"
+                    class="inline-flex min-h-[42px] items-center justify-center rounded-xl border border-line bg-surface px-4 py-2 text-xs sm:text-sm font-semibold text-ink hover:bg-warm transition-colors shrink-0 self-start sm:self-auto">
+                    ← Kembali ke Tampilan Pengguna
+                </button>
+            </div>
+
+            <!-- Tab Jenis Konten -->
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Pilih jenis konten yang ingin ditambah">
+                <button type="button" data-editor-tab="certificate"
+                    class="editor-tab-btn min-h-[42px] rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white shadow-cta transition-colors">
+                    + Sertifikat / Lomba
+                </button>
+                <button type="button" data-editor-tab="organization"
+                    class="editor-tab-btn min-h-[42px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-semibold text-muted hover:text-ink hover:bg-warm transition-colors">
+                    + Dokumentasi Organisasi
+                </button>
+                <button type="button" data-editor-tab="moment"
+                    class="editor-tab-btn min-h-[42px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-semibold text-muted hover:text-ink hover:bg-warm transition-colors">
+                    + Momen Baru
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                <!-- Kolom Kiri: Form Tambah Konten -->
+                <div class="lg:col-span-7 rounded-2xl bg-surface border border-line p-6 sm:p-7 shadow-card">
+                    <!-- Form Sertifikat -->
+                    <form id="editor-cert-form" class="editor-form space-y-4">
+                        <h3 class="text-lg font-bold text-ink">Tambah Sertifikat / Lomba Ekonomi</h3>
+                        <div>
+                            <label for="ed-cert-title" class="block text-sm font-semibold text-ink mb-1.5">Nama Lomba /
+                                Sertifikat</label>
+                            <input id="ed-cert-title" type="text" required
+                                placeholder="Contoh: Olimpiade Ekonomi Pelajar Tingkat Provinsi"
+                                class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="ed-cert-category"
+                                    class="block text-sm font-semibold text-ink mb-1.5">Kategori</label>
+                                <select id="ed-cert-category"
+                                    class="w-full rounded-xl border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-accent focus:outline-none">
+                                    <option value="Olimpiade Ekonomi">Olimpiade Ekonomi</option>
+                                    <option value="Esai & Analisis">Esai &amp; Analisis</option>
+                                    <option value="Seminar & Pelatihan">Seminar &amp; Pelatihan</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="ed-cert-year"
+                                    class="block text-sm font-semibold text-ink mb-1.5">Tahun</label>
+                                <input id="ed-cert-year" type="text" required value="2026"
+                                    class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="ed-cert-issuer"
+                                    class="block text-sm font-semibold text-ink mb-1.5">Penyelenggara</label>
+                                <input id="ed-cert-issuer" type="text" required
+                                    placeholder="Contoh: Fakultas Ekonomika & Bisnis"
+                                    class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                            </div>
+                            <div>
+                                <label for="ed-cert-achievement"
+                                    class="block text-sm font-semibold text-ink mb-1.5">Capaian / Peringkat</label>
+                                <input id="ed-cert-achievement" type="text" required
+                                    placeholder="Contoh: Juara 1 / Finalis"
+                                    class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="ed-cert-file" class="block text-sm font-semibold text-ink mb-1.5">Foto
+                                Sertifikat (Opsional)</label>
+                            <input id="ed-cert-file" type="file" accept="image/*"
+                                class="block w-full text-sm text-muted file:mr-3 file:rounded-xl file:border file:border-line file:bg-warm file:px-4 py-2 file:text-sm file:font-semibold file:text-ink" />
+                        </div>
+
+                        <div>
+                            <label for="ed-cert-notes" class="block text-sm font-semibold text-ink mb-1.5">Catatan
+                                Singkat</label>
+                            <textarea id="ed-cert-notes" rows="3"
+                                placeholder="Ceritakan pengalaman atau materi ekonomi yang dipelajari..."
+                                class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="btn-primary inline-flex min-h-[46px] items-center justify-center rounded-xl bg-accent px-6 py-2.5 text-sm font-semibold text-white hover:bg-accentHover shadow-cta">
+                            Simpan Sertifikat ke Halaman Pengguna
+                        </button>
+                    </form>
+
+                    <!-- Form Organisasi -->
+                    <form id="editor-org-form" class="editor-form hidden space-y-4">
+                        <h3 class="text-lg font-bold text-ink">Tambah Dokumentasi Organisasi</h3>
+                        <div>
+                            <label for="ed-org-name" class="block text-sm font-semibold text-ink mb-1.5">Nama Organisasi
+                                / Kegiatan</label>
+                            <input id="ed-org-name" type="text" required
+                                placeholder="Contoh: Bazar Wirausaha & Pasar Kreatif IPS"
+                                class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="ed-org-role" class="block text-sm font-semibold text-ink mb-1.5">Peran /
+                                    Divisi</label>
+                                <input id="ed-org-role" type="text" required placeholder="Contoh: Koordinator Acara"
+                                    class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                            </div>
+                            <div>
+                                <label for="ed-org-period" class="block text-sm font-semibold text-ink mb-1.5">Periode /
+                                    Tahun</label>
+                                <input id="ed-org-period" type="text" required value="2026"
+                                    class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="ed-org-file" class="block text-sm font-semibold text-ink mb-1.5">Foto Kegiatan
+                                (Opsional)</label>
+                            <input id="ed-org-file" type="file" accept="image/*"
+                                class="block w-full text-sm text-muted file:mr-3 file:rounded-xl file:border file:border-line file:bg-warm file:px-4 py-2 file:text-sm file:font-semibold file:text-ink" />
+                        </div>
+
+                        <div>
+                            <label for="ed-org-desc" class="block text-sm font-semibold text-ink mb-1.5">Cerita &amp;
+                                Pembelajaran</label>
+                            <textarea id="ed-org-desc" rows="3" required
+                                placeholder="Ceritakan dinamika tim dan momen serunya..."
+                                class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="btn-primary inline-flex min-h-[46px] items-center justify-center rounded-xl bg-accent px-6 py-2.5 text-sm font-semibold text-white hover:bg-accentHover shadow-cta">
+                            Simpan Organisasi ke Halaman Pengguna
+                        </button>
+                    </form>
+
+                    <!-- Form Momen -->
+                    <form id="editor-moment-form" class="editor-form hidden space-y-4">
+                        <h3 class="text-lg font-bold text-ink">Tambah Momen Baru</h3>
+                        <div>
+                            <label for="ed-moment-title" class="block text-sm font-semibold text-ink mb-1.5">Judul
+                                Momen</label>
+                            <input id="ed-moment-title" type="text" required
+                                placeholder="Contoh: Belajar Presentasi Studi Kasus Pertama"
+                                class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                        </div>
+
+                        <div>
+                            <label for="ed-moment-file" class="block text-sm font-semibold text-ink mb-1.5">Foto Momen
+                                (Opsional)</label>
+                            <input id="ed-moment-file" type="file" accept="image/*"
+                                class="block w-full text-sm text-muted file:mr-3 file:rounded-xl file:border file:border-line file:bg-warm file:px-4 py-2 file:text-sm file:font-semibold file:text-ink" />
+                        </div>
+
+                        <div>
+                            <label for="ed-moment-caption" class="block text-sm font-semibold text-ink mb-1.5">Cerita
+                                Singkat</label>
+                            <textarea id="ed-moment-caption" rows="3" required
+                                placeholder="Ceritakan hal baru atau perasaan di balik momen ini..."
+                                class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="btn-primary inline-flex min-h-[46px] items-center justify-center rounded-xl bg-accent px-6 py-2.5 text-sm font-semibold text-white hover:bg-accentHover shadow-cta">
+                            Simpan Momen ke Halaman Pengguna
+                        </button>
+                    </form>
+
+                    <p id="editor-feedback"
+                        class="hidden mt-4 rounded-xl bg-emerald-50 border border-emerald-200 px-4 py-2.5 text-xs sm:text-sm font-semibold text-emerald-800">
+                    </p>
+                </div>
+
+                <!-- Kolom Kanan: Daftar Konten Beserta Foto -->
+                <div class="lg:col-span-5 rounded-2xl bg-surface border border-line p-6 shadow-card space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-ink">Daftar Konten Tersimpan</h3>
+                        <span id="editor-total-count" class="text-xs font-semibold text-muted">0 item</span>
+                    </div>
+                    <div id="editor-item-list" class="space-y-3 max-h-[460px] overflow-y-auto pr-1"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TAMPILAN UTAMA PENGGUNA -->
+    <main id="top">
+        <!-- HERO SECTION -->
+        <section class="pt-5 pb-12 sm:pt-7 sm:pb-14 lg:pt-6 lg:pb-16 border-b border-line">
+            <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+                    <figure
+                        class="order-1 lg:order-2 lg:col-span-5 card-surface rounded-2xl bg-surface p-3 border border-line shadow-card">
+                        <div
+                            class="overflow-hidden rounded-xl min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] aspect-[4/5] bg-warm">
+                            <img src="assets/IMG_4021.JPG.jpeg"
+                                alt="Diskusi kelompok pelajar penuh semangat saat mempersiapkan lomba dan proyek"
+                                class="h-full w-full object-cover object-top" />
+                        </div>
+                        <figcaption
+                            class="px-2 pt-3 pb-1 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs sm:text-sm">
+                            <span class="font-semibold text-ink">Ruang Diskusi &amp; Lomba Ekonomi</span>
+                            <span class="text-muted">Ceria, ekspresif, terus bertumbuh</span>
+                        </figcaption>
+                    </figure>
+
+                    <div class="order-2 lg:order-1 lg:col-span-7 space-y-5 sm:space-y-6">
+                        <h1
+                            class="text-[clamp(2.35rem,5.5vw,4.25rem)] font-extrabold leading-[1.05] tracking-[-0.035em] text-ink">
+                            Cerita IPS, lomba ekonomi, dan momen yang kuabadikan.
+                        </h1>
+
+                        <p class="text-sm font-semibold tracking-wide text-accent">Prasasti Dara Kusuma</p>
+                        <p class="max-w-[60ch] text-base sm:text-lg leading-[1.65] text-muted">
+                            Halo, aku Dara. Anak IPS yang senang mengurai dinamika ekonomi, aktif turun di berbagai
+                            lomba,
+                            ceria dan mudah nyambung dengan orang baru, tahu jelas apa yang kumau, serta terus belajar
+                            tumbuh
+                            menjadi versi terbaik diriku sendiri.
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                            <a href="#sertifikat"
+                                class="btn-primary inline-flex min-h-[48px] items-center justify-center rounded-xl bg-accent px-6 py-3 text-sm sm:text-base font-semibold text-white hover:bg-accentHover shadow-cta">
+                                Lihat Sertifikat
+                            </a>
+                            <a href="#organisasi"
+                                class="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-line bg-surface px-6 py-3 text-sm sm:text-base font-semibold text-ink hover:bg-warm transition-colors">
+                                Dokumentasi Organisasi
+                            </a>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-4 pt-5 border-t border-line max-w-lg">
+                            <div>
+                                <p id="stat-certs" class="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-ink">0
+                                </p>
+                                <p class="text-xs sm:text-sm text-muted mt-0.5">Sertifikat &amp; Lomba</p>
+                            </div>
+                            <div>
+                                <p id="stat-orgs" class="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-ink">0
+                                </p>
+                                <p class="text-xs sm:text-sm text-muted mt-0.5">Kegiatan Organisasi</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-ink">IPS</p>
+                                <p class="text-xs sm:text-sm text-muted mt-0.5">Fokus Ekonomi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TENTANG AKU, SUKA & NGGAK SUKA, SERTA PROSES BERTUMBUH -->
+        <section id="tentang" class="py-12 sm:py-14 lg:py-16 border-b border-line">
+            <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 space-y-8">
+                <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                    <h2
+                        class="max-w-xl text-[clamp(1.75rem,3vw,2.5rem)] font-bold leading-[1.12] tracking-[-0.025em] text-ink">
+                        Siapa aku di balik papan tulis dan catatan ekonomi.
+                    </h2>
+                    <p class="max-w-md text-sm sm:text-base leading-[1.6] text-muted">
+                        Ceria, ekspresif, dan gampang akrab—tapi punya arah sendiri tentang hal yang bikin aku semangat
+                        maupun yang nggak cocok buatku.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6">
+                    <article
+                        class="reveal card-surface rounded-2xl bg-surface p-6 border border-line shadow-card space-y-2.5">
+                        <h3 class="text-xl font-bold tracking-[-0.02em] text-ink">Ekonomi &amp; Lomba</h3>
+                        <p class="text-sm sm:text-base leading-[1.65] text-muted">
+                            Membaca grafik inflasi, elastisitas pasar, sampai kebijakan fiskal bikin aku penasaran.
+                            Mengikuti
+                            lomba mapel ekonomi melatihku berpikir cepat sekaligus menyusun argumen dengan jelas.
+                        </p>
+                    </article>
+
+                    <article
+                        class="reveal card-surface rounded-2xl bg-surface p-6 border border-line shadow-card space-y-2.5">
+                        <h3 class="text-xl font-bold tracking-[-0.02em] text-ink">Ceria, Ekstrovert &amp; Punya Arah
+                        </h3>
+                        <p class="text-sm sm:text-base leading-[1.65] text-muted">
+                            Aku suka ngobrol, bertukar ide, dan menghidupkan suasana tim. Meski begitu, aku punya
+                            kemauan
+                            sendiri dan tahu betul mana yang benar-benar ingin kukejar dan mana yang nggak sesuai
+                            denganku.
+                        </p>
+                    </article>
+
+                    <article
+                        class="reveal card-surface rounded-2xl bg-surface p-6 border border-line shadow-card space-y-2.5">
+                        <h3 class="text-xl font-bold tracking-[-0.02em] text-ink">Tumbuh Meski Kadang Ragu</h3>
+                        <p class="text-sm sm:text-base leading-[1.65] text-muted">
+                            Jujur, rasa nggak percaya diri kadang masih mampir sebelum naik panggung atau mencoba hal
+                            baru.
+                            Bedanya, rasa ragu itu nggak pernah bikin aku berhenti berusaha jadi versi terbaik dari
+                            diriku sendiri.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
+                    <div class="rounded-2xl bg-surface p-6 sm:p-7 border border-line shadow-card space-y-3.5">
+                        <h3 class="text-xl font-bold tracking-[-0.02em] text-ink">Hal yang Aku Suka</h3>
+                        <ul class="space-y-2.5 text-sm sm:text-base text-muted leading-[1.6]">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-2 h-2 w-2 rounded-full bg-accent shrink-0"></span>
+                                <span>Bedah kasus ekonomi, diskusi seru bareng teman, dan tantangan lomba yang memacu
+                                    adrenalin.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-2 h-2 w-2 rounded-full bg-accent shrink-0"></span>
+                                <span>Mengabadikan potongan hari—dari ekspresi teman sampai cahaya sore setelah rapat
+                                    organisasi.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-2 h-2 w-2 rounded-full bg-accent shrink-0"></span>
+                                <span>Mencoba pengalaman baru yang bikin wawasan dan rasa beraniku ikut naik
+                                    kelas.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-warm p-6 sm:p-7 border border-line space-y-3.5">
+                        <h3 class="text-xl font-bold tracking-[-0.02em] text-ink">Hal yang Nggak Aku Suka</h3>
+                        <ul class="space-y-2.5 text-sm sm:text-base text-muted leading-[1.6]">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-2 h-2 w-2 rounded-full bg-ink shrink-0"></span>
+                                <span>Komunikasi yang muter-muter tanpa kejelasan arah atau pembagian peran yang
+                                    asal-asalan.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-2 h-2 w-2 rounded-full bg-ink shrink-0"></span>
+                                <span>Dipaksa ikut arus sekadar formalitas tanpa ruang belajar atau makna yang
+                                    jelas.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-2 h-2 w-2 rounded-full bg-ink shrink-0"></span>
+                                <span>Menyerah duluan pada rasa gugup sebelum benar-benar mencoba memberikan yang
+                                    terbaik.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARSIP SERTIFIKAT & LOMBA EKONOMI -->
+        <section id="sertifikat" class="py-12 sm:py-14 lg:py-16 border-b border-line">
+            <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 space-y-7">
+                <div class="reveal max-w-2xl space-y-2">
+                    <h2 class="text-[clamp(1.75rem,3vw,2.5rem)] font-bold leading-[1.12] tracking-[-0.025em] text-ink">
+                        Sertifikat &amp; jejak lomba ekonomi.
+                    </h2>
+                    <p class="text-sm sm:text-base leading-[1.65] text-muted">
+                        Catatan setiap kompetisi, latihan soal, dan forum belajar yang mengasah cara pandangku terhadap
+                        isu ekonomi dan pemecahan masalah. Klik kartu untuk melihat detailnya.
+                    </p>
+                </div>
+
+                <div id="cert-filters" class="reveal flex flex-wrap gap-2" role="group"
+                    aria-label="Filter kategori sertifikat">
+                    <button type="button" data-filter="Semua"
+                        class="cert-filter-btn min-h-[40px] rounded-xl bg-ink px-4 py-2 text-sm font-semibold text-white transition-colors">
+                        Semua
+                    </button>
+                    <button type="button" data-filter="Olimpiade Ekonomi"
+                        class="cert-filter-btn min-h-[40px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-muted hover:text-ink hover:bg-warm transition-colors">
+                        Olimpiade Ekonomi
+                    </button>
+                    <button type="button" data-filter="Esai & Analisis"
+                        class="cert-filter-btn min-h-[40px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-muted hover:text-ink hover:bg-warm transition-colors">
+                        Esai &amp; Analisis
+                    </button>
+                    <button type="button" data-filter="Seminar & Pelatihan"
+                        class="cert-filter-btn min-h-[40px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-muted hover:text-ink hover:bg-warm transition-colors">
+                        Seminar &amp; Pelatihan
+                    </button>
+                </div>
+
+                <div id="cert-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6"></div>
+            </div>
+        </section>
+
+        <!-- DOKUMENTASI ORGANISASI -->
+        <section id="organisasi" class="py-12 sm:py-14 lg:py-16 border-b border-line">
+            <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 space-y-7">
+                <div class="reveal max-w-2xl space-y-2">
+                    <h2 class="text-[clamp(1.75rem,3vw,2.5rem)] font-bold leading-[1.12] tracking-[-0.025em] text-ink">
+                        Dokumentasi organisasi &amp; kerja tim.
+                    </h2>
+                    <p class="text-sm sm:text-base leading-[1.65] text-muted">
+                        Tempatku belajar mendengar, mengatur alur acara, menyatukan pendapat yang berbeda, dan tetap
+                        menjaga energi positif saat hari-H makin dekat.
+                    </p>
+                </div>
+
+                <div id="org-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6"></div>
+            </div>
+        </section>
+
+        <!-- LENSA MOMEN & HAL BARU -->
+        <section id="momen" class="py-12 sm:py-14 lg:py-16 border-b border-line">
+            <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 space-y-7">
+                <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                    <h2
+                        class="max-w-xl text-[clamp(1.75rem,3vw,2.5rem)] font-bold leading-[1.12] tracking-[-0.025em] text-ink">
+                        Momen kecil &amp; hal baru yang kucoba.
+                    </h2>
+                    <p class="max-w-md text-sm sm:text-base leading-[1.6] text-muted">
+                        Potret obrolan sore, catatan belajar baru, dan keberanian melangkah keluar dari zona nyaman.
+                    </p>
+                </div>
+
+                <div id="moments-container"></div>
+            </div>
+        </section>
+
+        <!-- KONTAK / PENUTUP -->
+        <section id="kontak" class="py-12 sm:py-14 lg:py-16">
+            <div class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+                <div
+                    class="reveal rounded-2xl bg-warm border border-line p-7 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div class="max-w-xl space-y-2">
+                        <h2
+                            class="text-[clamp(1.65rem,2.8vw,2.25rem)] font-bold leading-[1.15] tracking-[-0.025em] text-ink">
+                            Punya ide lomba, proyek ekonomi, atau kegiatan seru?
+                        </h2>
+                        <p class="text-sm sm:text-base leading-[1.65] text-muted">
+                            Aku terbuka buat ngobrol, tukar pikiran seputar ekonomi dan organisasi, atau berkolaborasi
+                            di
+                            kegiatan positif yang jelas tujuannya.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3 shrink-0">
+                        <a href="mailto:dara@contoh.id"
+                            class="btn-primary inline-flex min-h-[48px] items-center justify-center rounded-xl bg-accent px-6 py-3 text-sm sm:text-base font-semibold text-white hover:bg-accentHover shadow-cta">
+                            Kirim Email
+                        </a>
+                        <button id="reset-data-btn" type="button"
+                            class="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-line bg-surface px-4 py-3 text-sm font-medium text-muted hover:text-ink transition-colors">
+                            Reset Data Contoh
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="site-footer" class="border-t border-line py-7">
+        <div
+            class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-muted">
+            <p class="font-medium text-ink">Prasasti Dara Kusuma — Portofolio Pelajar IPS, Ekonomi &amp; Organisasi</p>
+            <p>Terus belajar, tetap hangat, dan bertumbuh pelan-pelan.</p>
+        </div>
+    </footer>
+
+    <!-- BOTTOM NAVIGATION IKONIK UNTUK MOBILE -->
+    <nav id="mobile-bottom-nav" aria-label="Navigasi bawah mobile"
+        class="md:hidden fixed bottom-4 inset-x-4 z-40 mx-auto max-w-md rounded-2xl bg-surface/95 backdrop-blur-md border border-line p-1.5 shadow-nav">
+        <div class="grid grid-cols-5 items-center gap-1">
+            <a href="#top" data-nav-target="top"
+                class="bottom-nav-item is-active flex min-h-[50px] flex-col items-center justify-center gap-1 rounded-xl px-1 py-1.5 text-[11px] font-semibold">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 10.5L12 3l9 7.5" />
+                    <path d="M5 9.5V20h14V9.5" />
+                </svg>
+                <span>Awal</span>
+            </a>
+
+            <a href="#tentang" data-nav-target="tentang"
+                class="bottom-nav-item flex min-h-[50px] flex-col items-center justify-center gap-1 rounded-xl px-1 py-1.5 text-[11px] font-semibold text-muted hover:text-ink">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6" />
+                </svg>
+                <span>Tentang</span>
+            </a>
+
+            <a href="#sertifikat" data-nav-target="sertifikat"
+                class="bottom-nav-item flex min-h-[50px] flex-col items-center justify-center gap-1 rounded-xl px-1 py-1.5 text-[11px] font-semibold text-muted hover:text-ink">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="5" />
+                    <path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5" />
+                </svg>
+                <span>Sertifikat</span>
+            </a>
+
+            <a href="#organisasi" data-nav-target="organisasi"
+                class="bottom-nav-item flex min-h-[50px] flex-col items-center justify-center gap-1 rounded-xl px-1 py-1.5 text-[11px] font-semibold text-muted hover:text-ink">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="9" r="3" />
+                    <circle cx="16.5" cy="10.5" r="2.5" />
+                    <path d="M3.5 20c0-3 2.5-5 5.5-5s5.5 2 5.5 5" />
+                    <path d="M14.5 19.5c.4-2.1 2-3.5 4.2-3.5 1.5 0 2.7.7 3.3 2" />
+                </svg>
+                <span>Tim</span>
+            </a>
+
+            <a href="#momen" data-nav-target="momen"
+                class="bottom-nav-item flex min-h-[50px] flex-col items-center justify-center gap-1 rounded-xl px-1 py-1.5 text-[11px] font-semibold text-muted hover:text-ink">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="6" width="18" height="14" rx="2" />
+                    <path d="M8 6l1.5-2.5h5L16 6" />
+                    <circle cx="12" cy="13" r="3.2" />
+                </svg>
+                <span>Momen</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- MODAL LOGIN ADMIN (TERENKRIPSI SHA-256) -->
+    <div id="login-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 p-4 backdrop-blur-xs"
+        role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+        <div class="w-full max-w-md rounded-2xl bg-surface border border-line p-6 sm:p-7 shadow-lift space-y-5">
+            <div class="flex items-start justify-between gap-4">
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-accent">Buka Halaman Kelola Konten</p>
+                    <h3 id="login-modal-title" class="text-xl font-bold tracking-[-0.02em] text-ink mt-1">
+                        Masuk ke Dara
+                    </h3>
+                </div>
+                <button id="close-login-modal" type="button" aria-label="Tutup form login"
+                    class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line text-ink hover:bg-warm">
+                    ✕
+                </button>
+            </div>
+
+            <form id="login-form" class="space-y-4">
+                <div>
+                    <label for="login-username" class="block text-sm font-semibold text-ink mb-1.5">Username</label>
+                    <input id="login-username" name="username" type="text" required autocomplete="username"
+                        placeholder="Masukkan username"
+                        class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                </div>
+
+                <div>
+                    <label for="login-password" class="block text-sm font-semibold text-ink mb-1.5">Password</label>
+                    <input id="login-password" name="password" type="password" required autocomplete="current-password"
+                        placeholder="Masukkan password"
+                        class="w-full rounded-xl border border-line bg-canvas px-4 py-2.5 text-sm text-ink focus:border-accent focus:outline-none" />
+                </div>
+
+                <p id="login-error"
+                    class="hidden rounded-xl bg-red-50 border border-red-200 px-3.5 py-2 text-xs font-medium text-red-700">
+                </p>
+
+                <div class="rounded-xl bg-warm border border-line p-3 text-xs text-muted space-y-1">
+                    <p class="font-semibold text-ink">Enkripsi Password Otomatis (SHA-256)</p>
+                    <p class="font-mono break-all text-[11px]" id="hash-preview">Hash tersimpan: memuat...</p>
+                </div>
+
+                <div class="flex justify-end gap-3 pt-1">
+                    <button type="button" id="cancel-login-btn"
+                        class="min-h-[44px] rounded-xl border border-line px-4 py-2 text-sm font-semibold text-muted hover:text-ink">
+                        Batal
+                    </button>
+                    <button type="submit"
+                        class="btn-primary min-h-[44px] rounded-xl bg-accent px-5 py-2 text-sm font-semibold text-white hover:bg-accentHover">
+                        Masuk &amp; Buka Halaman
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL DETAIL SERTIFIKAT -->
+    <div id="cert-detail-modal"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 p-4 backdrop-blur-xs" role="dialog"
+        aria-modal="true" aria-labelledby="detail-title">
+        <div
+            class="w-full max-w-xl rounded-2xl bg-surface border border-line p-6 sm:p-7 shadow-lift space-y-5 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-4">
+                <div>
+                    <p id="detail-category" class="text-xs font-semibold uppercase tracking-wider text-accent"></p>
+                    <h3 id="detail-title" class="text-2xl font-bold tracking-[-0.02em] text-ink mt-1"></h3>
+                </div>
+                <button id="close-detail-modal" type="button" aria-label="Tutup detail sertifikat"
+                    class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line text-ink hover:bg-warm shrink-0">
+                    ✕
+                </button>
+            </div>
+
+            <div class="overflow-hidden rounded-xl aspect-[16/10] bg-warm border border-line">
+                <img id="detail-image" src="" alt="" class="h-full w-full object-cover" />
+            </div>
+
+            <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
+                <span>Penyelenggara: <strong id="detail-issuer" class="font-semibold text-ink"></strong></span>
+                <span>Tahun: <strong id="detail-year" class="font-semibold text-ink"></strong></span>
+                <span>Capaian: <strong id="detail-achievement" class="font-semibold text-ink"></strong></span>
+            </div>
+
+            <p id="detail-notes" class="text-sm sm:text-base leading-[1.65] text-muted"></p>
+        </div>
+    </div>
+
+    <script>
+        const STORAGE_KEY = 'dara_portfolio_v11';
+        const AUTH_KEY = 'dara_portfolio_auth_v1';
+        const ADMIN_USERNAME = 'dara';
+        const ADMIN_PLAIN_PW = 'dara123';
+
+        (function syncOpenGraphUrl() {
+            if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+                const ogUrl = document.querySelector('meta[property="og:url"]');
+                if (ogUrl) ogUrl.setAttribute('content', window.location.href);
+            }
+        })();
+
+        const PW_SALT = 'dara-portfolio-salt-2026:';
+        async function hashPassword(plainText) {
+            const input = `${PW_SALT}${String(plainText)}`;
+            if (window.crypto && window.crypto.subtle && window.isSecureContext) {
+                const buf = new TextEncoder().encode(input);
+                const digest = await window.crypto.subtle.digest('SHA-256', buf);
+                return Array.from(new Uint8Array(digest))
+                    .map((b) => b.toString(16).padStart(2, '0'))
+                    .join('');
+            }
+            let h1 = 0x811c9dc5;
+            let h2 = 0x01000193;
+            for (let i = 0; i < input.length; i++) {
+                const code = input.charCodeAt(i);
+                h1 ^= code;
+                h1 = Math.imul(h1, 0x01000193);
+                h2 ^= code + i;
+                h2 = Math.imul(h2, 0x85ebca6b);
+            }
+            return `fb-${(h1 >>> 0).toString(16).padStart(8, '0')}${(h2 >>> 0).toString(16).padStart(8, '0')}`;
+        }
+
+        let expectedPasswordHash = '';
+        let isLoggedIn = false;
+        let isKelolaViewActive = false;
+
+        const DEFAULT_DATA = {
+            certificates: [
+                {
+                    id: 'cert-1',
+                    title: 'Olimpiade Ekonomi & Kebijakan Publik Pelajar',
+                    category: 'Olimpiade Ekonomi',
+                    year: '2026',
+                    issuer: 'Himpunan Mahasiswa Ekonomi',
+                    achievement: 'Semifinalis Tingkat Regional',
+                    image: 'assets/piagam-penghargaan.jpg',
+                    notes: 'Menguji analisis permintaan-penawaran, inflasi daerah, dan studi kasus UMKM. Sempat deg-degan di sesi presentasi, tapi justru di situlah kepercayaan diriku ikut terasah.'
+                },
+                {
+                    id: 'cert-2',
+                    title: 'Kompetisi Esai Ekonomi Kreatif & Literasi Keuangan',
+                    category: 'Esai & Analisis',
+                    year: '2025',
+                    issuer: 'Forum Pelajar IPS Nusantara',
+                    achievement: 'Juara 2 Kategori Pelajar',
+                    image: 'assets/IMG_2372.JPG.jpeg',
+                    notes: 'Membahas kebiasaan menabung dan perencanaan anggaran anak muda secara praktis dengan bahasa yang mudah dipahami.'
+                },
+                {
+                    id: 'cert-3',
+                    title: 'Workshop Analisis Data Ekonomi & Debat Kebijakan',
+                    category: 'Seminar & Pelatihan',
+                    year: '2025',
+                    issuer: 'Komunitas Studi Ekonomi Sekolah',
+                    achievement: 'Peserta Terbaik Sesi Diskusi',
+                    image: 'assets/IMG_5683.PNG',
+                    notes: 'Belajar membaca tren harga dan menyampaikan argumen singkat dengan runtut tanpa kehilangan energi antusias.'
+                }
+            ],
+            organizations: [
+                {
+                    id: 'org-1',
+                    orgName: 'Bazar Wirausaha & Pasar Kreatif IPS',
+                    role: 'Koordinator Tim Lapangan & Relasi Tenant',
+                    period: '2026',
+                    image: 'assets/IMG_5679.jpg',
+                    description: 'Mengatur alur lapak, menyusun skema harga promo, dan berkoordinasi langsung dengan peserta bazar. Seru karena ketemu banyak orang dan melihat ide jualan berjalan nyata.'
+                },
+                {
+                    id: 'org-2',
+                    orgName: 'OSIS / Divisi Sosial, Komunikasi & Dokumentasi',
+                    role: 'Penggerak Kegiatan & Dokumentator',
+                    period: '2025 – 2026',
+                    image: 'assets/IMG_5651.jpg',
+                    description: 'Menjembatani komunikasi antaranggota, membantu briefing acara, sekaligus memotret momen-momen kecil yang sering kelewat saat semua orang sibuk bekerja.'
+                },
+                {
+                    id: 'org-3',
+                    orgName: 'Klub Diskusi & Simulasi Ekonomi Pelajar',
+                    role: 'Moderator & Penyusun Studi Kasus',
+                    period: '2025',
+                    image: 'assets/IMG_5680.jpg',
+                    description: 'Memandu sesi tanya-jawab mingguan seputar isu ekonomi sehari-hari supaya teman-teman lebih santai dan percaya diri berpendapat.'
+                }
+            ],
+            moments: [
+                {
+                    id: 'mom-1',
+                    title: 'Catatan Sebelum Babak Final',
+                    caption: 'Merangkum poin ekonomi mikro dan studi kasus di sela tawa biar pikiran tetap segar dan nggak tegang berlebihan.',
+                    image: 'assets/IMG_4021.JPG.jpeg'
+                },
+                {
+                    id: 'mom-2',
+                    title: 'Tawa Setelah Rapat Selesai',
+                    caption: 'Momen melepas penat dan saling menyemangati lagi setelah menyusun rundown acara.',
+                    image: 'assets/IMG_5474.JPEG'
+                },
+                {
+                    id: 'mom-3',
+                    title: 'Jurnal Hal Baru Minggu Ini',
+                    caption: 'Mencatat pelajaran dari percobaan pertama yang kadang gugup di awal, tapi selalu bikin bertumbuh.',
+                    image: 'assets/IMG_5683.PNG'
+                }
+            ]
+        };
+
+        function loadData() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return structuredClone(DEFAULT_DATA);
+                const parsed = JSON.parse(raw);
+                return {
+                    certificates: Array.isArray(parsed.certificates) ? parsed.certificates : structuredClone(DEFAULT_DATA.certificates),
+                    organizations: Array.isArray(parsed.organizations) ? parsed.organizations : structuredClone(DEFAULT_DATA.organizations),
+                    moments: Array.isArray(parsed.moments) ? parsed.moments : structuredClone(DEFAULT_DATA.moments)
+                };
+            } catch {
+                return structuredClone(DEFAULT_DATA);
+            }
+        }
+
+        function saveData(data) {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+            } catch {
+                // Abaikan jika penyimpanan penuh
+            }
+        }
+
+        let state = loadData();
+        let activeFilter = 'Semua';
+
+        const certGrid = document.getElementById('cert-grid');
+        const orgGrid = document.getElementById('org-grid');
+        const momentsContainer = document.getElementById('moments-container');
+        const statCerts = document.getElementById('stat-certs');
+        const statOrgs = document.getElementById('stat-orgs');
+        const kelolaSection = document.getElementById('kelola-konten');
+        const userMainEl = document.getElementById('top');
+        const userFooterEl = document.getElementById('site-footer');
+        const mobileBottomNavEl = document.getElementById('mobile-bottom-nav');
+        const desktopUserNavEl = document.getElementById('desktop-user-nav');
+        const headerSapaBtnEl = document.getElementById('header-sapa-btn');
+        const toggleKelolaViewBtn = document.getElementById('toggle-kelola-view-btn');
+        const editorItemList = document.getElementById('editor-item-list');
+        const editorTotalCount = document.getElementById('editor-total-count');
+        const editorFeedback = document.getElementById('editor-feedback');
+
+        function showEditorFeedback(msg) {
+            editorFeedback.textContent = msg;
+            editorFeedback.classList.remove('hidden');
+            clearTimeout(showEditorFeedback._t);
+            showEditorFeedback._t = setTimeout(() => {
+                editorFeedback.classList.add('hidden');
+            }, 3500);
+        }
+
+        function updateStats() {
+            statCerts.textContent = String(state.certificates.length);
+            statOrgs.textContent = String(state.organizations.length);
+            renderEditorList();
+        }
+
+        function escapeHtml(str = '') {
+            return String(str)
+                .replaceAll('&', '&amp;')
+                .replaceAll('<', '&lt;')
+                .replaceAll('>', '&gt;')
+                .replaceAll('"', '&quot;')
+                .replaceAll("'", '&#39;');
+        }
+
+        function renderEditorList() {
+            const combined = [
+                ...state.certificates.map((c) => ({ type: 'certificate', id: c.id, tag: 'Sertifikat', title: c.title, meta: c.year, image: c.image })),
+                ...state.organizations.map((o) => ({ type: 'organization', id: o.id, tag: 'Organisasi', title: o.orgName, meta: o.period, image: o.image })),
+                ...state.moments.map((m) => ({ type: 'moment', id: m.id, tag: 'Momen', title: m.title, meta: 'Galeri', image: m.image }))
+            ];
+
+            editorTotalCount.textContent = `${combined.length} item`;
+
+            if (!combined.length) {
+                editorItemList.innerHTML = `<p class="text-sm text-muted">Belum ada konten tersimpan.</p>`;
+                return;
+            }
+
+            editorItemList.innerHTML = combined
+                .map(
+                    (item) => `
+          <div class="flex items-center justify-between gap-3 rounded-xl border border-line bg-canvas p-2.5">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="h-12 w-12 rounded-lg overflow-hidden bg-warm border border-line shrink-0">
+                <img
+                  src="${escapeHtml(item.image || '')}"
+                  alt="${escapeHtml(item.title)}"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+              <div class="min-w-0">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-accent">${escapeHtml(item.tag)} · ${escapeHtml(item.meta)}</p>
+                <p class="text-sm font-semibold text-ink truncate">${escapeHtml(item.title)}</p>
+              </div>
+            </div>
+            <button
+              type="button"
+              data-del-type="${escapeHtml(item.type)}"
+              data-del-id="${escapeHtml(item.id)}"
+              class="del-content-btn shrink-0 rounded-lg border border-line bg-surface px-2.5 py-1.5 text-xs font-semibold text-muted hover:text-red-700 hover:border-red-200 transition-colors"
+            >
+              Hapus
+            </button>
+          </div>
+        `
+                )
+                .join('');
+
+            document.querySelectorAll('.del-content-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const { delType, delId } = btn.dataset;
+                    if (delType === 'certificate') {
+                        state.certificates = state.certificates.filter((x) => x.id !== delId);
+                        renderCertificates();
+                    } else if (delType === 'organization') {
+                        state.organizations = state.organizations.filter((x) => x.id !== delId);
+                        renderOrganizations();
+                    } else if (delType === 'moment') {
+                        state.moments = state.moments.filter((x) => x.id !== delId);
+                        renderMoments();
+                    }
+                    saveData(state);
+                    updateStats();
+                    showEditorFeedback('Konten dihapus dari tampilan pengguna.');
+                });
+            });
+        }
+
+        function updateAuthUI() {
+            const showKelolaOnly = isLoggedIn && isKelolaViewActive;
+            kelolaSection.classList.toggle('hidden', !showKelolaOnly);
+            userMainEl.classList.toggle('hidden', showKelolaOnly);
+            userFooterEl.classList.toggle('hidden', showKelolaOnly);
+            mobileBottomNavEl.classList.toggle('hidden', showKelolaOnly);
+            desktopUserNavEl.classList.toggle('md:hidden', showKelolaOnly);
+            headerSapaBtnEl.classList.toggle('hidden', showKelolaOnly);
+
+            document.getElementById('admin-badge').classList.toggle('hidden', !isLoggedIn);
+            document.getElementById('admin-badge').classList.toggle('inline-flex', isLoggedIn);
+            document.getElementById('logout-admin-btn').classList.toggle('hidden', !isLoggedIn);
+            document.getElementById('logout-admin-btn').classList.toggle('inline-flex', isLoggedIn);
+            toggleKelolaViewBtn.classList.toggle('hidden', !isLoggedIn);
+            toggleKelolaViewBtn.classList.toggle('inline-flex', isLoggedIn);
+            toggleKelolaViewBtn.textContent = showKelolaOnly ? 'Halaman Pengguna' : 'Halaman Kelola';
+
+            if (showKelolaOnly) {
+                window.scrollTo({ top: 0, behavior: 'instant' });
+            }
+        }
+
+        async function initAuth() {
+            expectedPasswordHash = await hashPassword(ADMIN_PLAIN_PW);
+            const hashPreview = document.getElementById('hash-preview');
+            if (hashPreview) {
+                hashPreview.textContent = `SHA-256("dara123"): ${expectedPasswordHash}`;
+            }
+            try {
+                const savedSession = JSON.parse(sessionStorage.getItem(AUTH_KEY) || 'null');
+                if (savedSession && savedSession.user === ADMIN_USERNAME && savedSession.hash === expectedPasswordHash) {
+                    isLoggedIn = true;
+                    isKelolaViewActive = true;
+                }
+            } catch {
+                isLoggedIn = false;
+                isKelolaViewActive = false;
+            }
+            updateAuthUI();
+        }
+
+        function renderCertificates() {
+            const filtered =
+                activeFilter === 'Semua'
+                    ? state.certificates
+                    : state.certificates.filter((item) => item.category === activeFilter);
+
+            if (!filtered.length) {
+                certGrid.innerHTML = `
+          <div class="col-span-full rounded-2xl border border-dashed border-line bg-surface p-10 text-center space-y-2">
+            <p class="text-base font-semibold text-ink">Belum ada sertifikat di kategori ini.</p>
+            <p class="text-sm text-muted">Klik nama "Dara" di pojok kiri atas untuk login dan membuka halaman tambah konten.</p>
+          </div>
+        `;
+                return;
+            }
+
+            certGrid.innerHTML = filtered
+                .map(
+                    (item) => `
+          <article class="card-surface rounded-2xl bg-surface p-3 border border-line shadow-card flex flex-col justify-between">
+            <div>
+              <div class="overflow-hidden rounded-xl aspect-[16/10] bg-warm border border-line/60">
+                <img
+                  src="${escapeHtml(item.image)}"
+                  alt="${escapeHtml(item.title)}"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+              <div class="px-2 pt-4 space-y-2">
+                <p class="text-xs font-semibold uppercase tracking-wider text-accent">
+                  ${escapeHtml(item.category)} · ${escapeHtml(item.year)}
+                </p>
+                <h3 class="text-lg font-bold leading-snug tracking-[-0.015em] text-ink">
+                  ${escapeHtml(item.title)}
+                </h3>
+                <p class="text-sm text-muted">${escapeHtml(item.issuer)} — ${escapeHtml(item.achievement)}</p>
+              </div>
+            </div>
+            <div class="px-2 pt-4 pb-1.5">
+              <button
+                type="button"
+                data-cert-id="${escapeHtml(item.id)}"
+                class="view-cert-btn inline-flex min-h-[40px] items-center text-sm font-semibold text-accent hover:underline"
+              >
+                Lihat Detail Sertifikat →
+              </button>
+            </div>
+          </article>
+        `
+                )
+                .join('');
+
+            document.querySelectorAll('.view-cert-btn').forEach((btn) => {
+                btn.addEventListener('click', () => openCertDetail(btn.dataset.certId));
+            });
+        }
+
+        function renderOrganizations() {
+            orgGrid.innerHTML = state.organizations
+                .map((item, idx) => {
+                    const isFeatured = idx === 0 && state.organizations.length >= 2;
+                    return `
+          <article class="card-surface rounded-2xl bg-surface p-3 border border-line shadow-card flex flex-col ${isFeatured ? 'lg:col-span-7' : 'lg:col-span-5'
+                        }">
+            <div class="overflow-hidden rounded-xl ${isFeatured ? 'aspect-[16/10]' : 'aspect-[16/10] lg:aspect-[4/3]'
+                        } bg-warm border border-line/60">
+              <img
+                src="${escapeHtml(item.image)}"
+                alt="${escapeHtml(item.orgName)}"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="px-2 pt-4 pb-2 space-y-2">
+              <p class="text-xs font-semibold uppercase tracking-wider text-accent">
+                ${escapeHtml(item.role)} · ${escapeHtml(item.period)}
+              </p>
+              <h3 class="${isFeatured ? 'text-xl sm:text-2xl' : 'text-xl'} font-bold tracking-[-0.02em] text-ink">
+                ${escapeHtml(item.orgName)}
+              </h3>
+              <p class="text-sm sm:text-base leading-[1.65] text-muted">
+                ${escapeHtml(item.description)}
+              </p>
+            </div>
+          </article>
+        `;
+                })
+                .join('');
+        }
+
+        function renderMoments() {
+            if (!state.moments.length) {
+                momentsContainer.innerHTML = '';
+                return;
+            }
+            const [first, ...rest] = state.moments;
+            momentsContainer.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
+          <figure class="lg:col-span-7 card-surface rounded-2xl bg-surface p-3 border border-line shadow-card flex flex-col justify-between">
+            <div class="overflow-hidden rounded-xl aspect-[16/10] bg-warm">
+              <img
+                src="${escapeHtml(first.image)}"
+                alt="${escapeHtml(first.title)}"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <figcaption class="px-2 pt-4 pb-1 space-y-1">
+              <p class="text-lg font-bold text-ink">${escapeHtml(first.title)}</p>
+              <p class="text-sm text-muted leading-[1.6]">${escapeHtml(first.caption)}</p>
+            </figcaption>
+          </figure>
+
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5 lg:gap-6">
+            ${rest
+                    .map(
+                        (m) => `
+              <figure class="card-surface rounded-2xl bg-surface p-3 border border-line shadow-card flex flex-col sm:flex-row lg:flex-row items-center gap-4">
+                <div class="overflow-hidden rounded-xl w-full sm:w-36 lg:w-40 aspect-[4/3] bg-warm shrink-0">
+                  <img
+                    src="${escapeHtml(m.image)}"
+                    alt="${escapeHtml(m.title)}"
+                    class="h-full w-full object-cover"
+                  />
+                </div>
+                <figcaption class="px-2 lg:px-0 py-1 space-y-1">
+                  <p class="text-base font-bold text-ink">${escapeHtml(m.title)}</p>
+                  <p class="text-xs sm:text-sm text-muted leading-[1.55]">${escapeHtml(m.caption)}</p>
+                </figcaption>
+              </figure>
+            `
+                    )
+                    .join('')}
+          </div>
+        </div>
+      `;
+        }
+
+        // Tab di halaman baru #kelola-konten
+        const editorTabs = document.querySelectorAll('.editor-tab-btn');
+        const editorForms = {
+            certificate: document.getElementById('editor-cert-form'),
+            organization: document.getElementById('editor-org-form'),
+            moment: document.getElementById('editor-moment-form')
+        };
+
+        editorTabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+                const target = tab.dataset.editorTab;
+                editorTabs.forEach((t) => {
+                    const active = t.dataset.editorTab === target;
+                    t.className = active
+                        ? 'editor-tab-btn min-h-[42px] rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white shadow-cta transition-colors'
+                        : 'editor-tab-btn min-h-[42px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-semibold text-muted hover:text-ink hover:bg-canvas transition-colors';
+                });
+                Object.entries(editorForms).forEach(([key, formEl]) => {
+                    formEl.classList.toggle('hidden', key !== target);
+                });
+            });
+        });
+
+        // Tombol pindah antara halaman kelola dan tampilan pengguna
+        toggleKelolaViewBtn.addEventListener('click', () => {
+            if (!isLoggedIn) return openLoginModal();
+            isKelolaViewActive = !isKelolaViewActive;
+            updateAuthUI();
+        });
+
+        document.getElementById('back-to-user-page-btn').addEventListener('click', () => {
+            isKelolaViewActive = false;
+            updateAuthUI();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Modal Login saat klik tulisan nama "Dara" di pojok kiri atas
+        const loginModal = document.getElementById('login-modal');
+        const loginForm = document.getElementById('login-form');
+        const loginError = document.getElementById('login-error');
+
+        function openLoginModal() {
+            if (isLoggedIn) {
+                isKelolaViewActive = true;
+                updateAuthUI();
+                return;
+            }
+            loginError.classList.add('hidden');
+            loginError.textContent = '';
+            loginForm.reset();
+            loginModal.classList.remove('hidden');
+            loginModal.classList.add('flex');
+            setTimeout(() => document.getElementById('login-username').focus(), 40);
+        }
+
+        function closeLoginModal() {
+            loginModal.classList.add('hidden');
+            loginModal.classList.remove('flex');
+            loginForm.reset();
+            loginError.classList.add('hidden');
+        }
+
+        document.getElementById('brand-login-trigger').addEventListener('click', openLoginModal);
+        document.getElementById('close-login-modal').addEventListener('click', closeLoginModal);
+        document.getElementById('cancel-login-btn').addEventListener('click', closeLoginModal);
+        loginModal.addEventListener('click', (e) => {
+            if (e.target === loginModal) closeLoginModal();
+        });
+
+        loginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const inputUser = document.getElementById('login-username').value.trim();
+            const inputPw = document.getElementById('login-password').value;
+            const inputHash = await hashPassword(inputPw);
+
+            if (inputUser === ADMIN_USERNAME && inputHash === expectedPasswordHash) {
+                isLoggedIn = true;
+                isKelolaViewActive = true;
+                try {
+                    sessionStorage.setItem(AUTH_KEY, JSON.stringify({ user: inputUser, hash: inputHash }));
+                } catch {
+                    // Abaikan error storage
+                }
+                updateAuthUI();
+                closeLoginModal();
+            } else {
+                loginError.textContent = 'Username atau password salah. Gunakan dara dan dara123.';
+                loginError.classList.remove('hidden');
+            }
+        });
+
+        document.getElementById('logout-admin-btn').addEventListener('click', () => {
+            isLoggedIn = false;
+            isKelolaViewActive = false;
+            try {
+                sessionStorage.removeItem(AUTH_KEY);
+            } catch {
+                // Abaikan error storage
+            }
+            updateAuthUI();
+        });
+
+        // Filter Sertifikat
+        document.querySelectorAll('.cert-filter-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                activeFilter = btn.dataset.filter;
+                document.querySelectorAll('.cert-filter-btn').forEach((b) => {
+                    const isSelected = b.dataset.filter === activeFilter;
+                    b.className = isSelected
+                        ? 'cert-filter-btn min-h-[40px] rounded-xl bg-ink px-4 py-2 text-sm font-semibold text-white transition-colors'
+                        : 'cert-filter-btn min-h-[40px] rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium text-muted hover:text-ink hover:bg-warm transition-colors';
+                });
+                renderCertificates();
+            });
+        });
+
+        // Modal Detail Sertifikat
+        const detailModal = document.getElementById('cert-detail-modal');
+        function openCertDetail(id) {
+            const cert = state.certificates.find((c) => c.id === id);
+            if (!cert) return;
+            document.getElementById('detail-category').textContent = cert.category;
+            document.getElementById('detail-title').textContent = cert.title;
+            document.getElementById('detail-image').src = cert.image;
+            document.getElementById('detail-image').alt = cert.title;
+            document.getElementById('detail-issuer').textContent = cert.issuer;
+            document.getElementById('detail-year').textContent = cert.year;
+            document.getElementById('detail-achievement').textContent = cert.achievement;
+            document.getElementById('detail-notes').textContent =
+                cert.notes || 'Catatan pengalaman untuk sertifikat ini belum ditambahkan.';
+            detailModal.classList.remove('hidden');
+            detailModal.classList.add('flex');
+        }
+
+        document.getElementById('close-detail-modal').addEventListener('click', () => {
+            detailModal.classList.add('hidden');
+            detailModal.classList.remove('flex');
+        });
+
+        detailModal.addEventListener('click', (e) => {
+            if (e.target === detailModal) {
+                detailModal.classList.add('hidden');
+                detailModal.classList.remove('flex');
+            }
+        });
+
+        function readImageFile(fileInput, fallbackUrl) {
+            return new Promise((resolve) => {
+                const file = fileInput.files && fileInput.files[0];
+                if (!file) return resolve(fallbackUrl);
+                const reader = new FileReader();
+                reader.onload = () => resolve(String(reader.result));
+                reader.onerror = () => resolve(fallbackUrl);
+                reader.readAsDataURL(file);
+            });
+        }
+
+        // Submit Tambah Sertifikat dari halaman kelola
+        editorForms.certificate.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!isLoggedIn) return openLoginModal();
+            const imageUrl = await readImageFile(
+                document.getElementById('ed-cert-file'),
+                'assets/piagam-penghargaan.jpg'
+            );
+
+            state.certificates.unshift({
+                id: 'cert-' + Date.now(),
+                title: document.getElementById('ed-cert-title').value.trim(),
+                category: document.getElementById('ed-cert-category').value,
+                year: document.getElementById('ed-cert-year').value.trim() || '2026',
+                issuer: document.getElementById('ed-cert-issuer').value.trim(),
+                achievement: document.getElementById('ed-cert-achievement').value.trim(),
+                image: imageUrl,
+                notes: document.getElementById('ed-cert-notes').value.trim()
+            });
+
+            saveData(state);
+            updateStats();
+            renderCertificates();
+            editorForms.certificate.reset();
+            showEditorFeedback('Sertifikat berhasil disimpan ke tampilan pengguna.');
+        });
+
+        // Submit Tambah Organisasi dari halaman kelola
+        editorForms.organization.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!isLoggedIn) return openLoginModal();
+            const imageUrl = await readImageFile(
+                document.getElementById('ed-org-file'),
+                'assets/IMG_5651.jpg'
+            );
+
+            state.organizations.unshift({
+                id: 'org-' + Date.now(),
+                orgName: document.getElementById('ed-org-name').value.trim(),
+                role: document.getElementById('ed-org-role').value.trim(),
+                period: document.getElementById('ed-org-period').value.trim() || '2026',
+                image: imageUrl,
+                description: document.getElementById('ed-org-desc').value.trim()
+            });
+
+            saveData(state);
+            updateStats();
+            renderOrganizations();
+            editorForms.organization.reset();
+            showEditorFeedback('Dokumentasi organisasi berhasil disimpan ke tampilan pengguna.');
+        });
+
+        // Submit Tambah Momen dari halaman kelola
+        editorForms.moment.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!isLoggedIn) return openLoginModal();
+            const imageUrl = await readImageFile(
+                document.getElementById('ed-moment-file'),
+                'assets/IMG_5474.JPEG'
+            );
+
+            state.moments.unshift({
+                id: 'mom-' + Date.now(),
+                title: document.getElementById('ed-moment-title').value.trim(),
+                caption: document.getElementById('ed-moment-caption').value.trim(),
+                image: imageUrl
+            });
+
+            saveData(state);
+            updateStats();
+            renderMoments();
+            editorForms.moment.reset();
+            showEditorFeedback('Momen baru berhasil disimpan ke tampilan pengguna.');
+        });
+
+        // Reset Data Contoh
+        document.getElementById('reset-data-btn').addEventListener('click', () => {
+            state = structuredClone(DEFAULT_DATA);
+            saveData(state);
+            updateStats();
+            renderCertificates();
+            renderOrganizations();
+            renderMoments();
+        });
+
+        // Sinkronisasi Status Aktif Bottom Nav Mobile
+        const bottomNavItems = document.querySelectorAll('.bottom-nav-item');
+        const trackedSections = ['top', 'tentang', 'sertifikat', 'organisasi', 'momen']
+            .map((id) => document.getElementById(id))
+            .filter(Boolean);
+
+        function setActiveBottomNav(targetId) {
+            bottomNavItems.forEach((item) => {
+                const isActive = item.dataset.navTarget === targetId;
+                item.classList.toggle('is-active', isActive);
+                item.classList.toggle('text-muted', !isActive);
+                item.classList.toggle('hover:text-ink', !isActive);
+            });
+        }
+
+        bottomNavItems.forEach((item) => {
+            item.addEventListener('click', () => {
+                setActiveBottomNav(item.dataset.navTarget);
+            });
+        });
+
+        window.addEventListener(
+            'scroll',
+            () => {
+                if (isLoggedIn && isKelolaViewActive) return;
+                const scrollProbe = window.scrollY + window.innerHeight * 0.35;
+                let currentId = 'top';
+                for (const sec of trackedSections) {
+                    if (sec.offsetTop <= scrollProbe) {
+                        currentId = sec.id;
+                    }
+                }
+                setActiveBottomNav(currentId);
+            },
+            { passive: true }
+        );
+
+        // Animasi Muncul Saat Scroll
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.12 }
+        );
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+        // Render Awal
+        initAuth();
+        updateStats();
+        renderCertificates();
+        renderOrganizations();
+        renderMoments();
+    </script>
+</body>
+
+</html>
